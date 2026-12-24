@@ -2,6 +2,8 @@
 
 Pipeline data, REST API, dan dashboard interaktif untuk data agregat kependudukan **Kabupaten Banjar Semester II 2025**, bersumber dari Buku Agregat Kependudukan Dinas Kependudukan dan Pencatatan Sipil Kabupaten Banjar.
 
+**Demo langsung: https://kependudukan-banjar.streamlit.app**
+
 ![Dashboard](docs/dashboard.jpg)
 
 ## Temuan utama
